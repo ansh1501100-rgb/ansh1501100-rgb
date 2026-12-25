@@ -8,12 +8,12 @@ I build **desktop apps**, **privacy & computer-vision tools**, **audio/DJ experi
 
 ### Windows Desktop & Privacy Tools
 
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **[DynamicIslandWindows](https://github.com/ansh1501100-rgb/DynamicIslandWindows)** | Native Windows 10/11 desktop activity hub inspired by Dynamic Island with spring animations, media controls, timers, notifications, battery, telemetry, and plugins | C#, .NET 8, WinUI 3, Win32, SQLite |
-| **[FaceGuard-AI-Rust](https://github.com/ansh1501100-rgb/FaceGuard-AI-Rust)** | Ultra-low-RAM native Rust v2.0 webcam presence guard with live hand-skeleton gesture controls, DPAPI-encrypted face storage, and privacy overlay | Rust, egui/eframe, ONNX Runtime, Win32 |
-| **[FaceGuard-AI](https://github.com/ansh1501100-rgb/FaceGuard-AI)** | Local-first Windows facial presence detection and multi-monitor screen privacy guard with 8-state hysteresis engine and tray integration | Electron, Python, ONNX, MediaPipe |
-| **[disk-sweep](https://github.com/ansh1501100-rgb/disk-sweep)** | Local Windows storage scanner and cleaner for cache, temp files, exact/perceptual duplicate photos, and duplicate documents with Recycle Bin safety | Python, HTML/CSS/JS |
+| Project | Description | Download | Stack |
+| :--- | :--- | :--- | :--- |
+| **[DynamicIslandWindows](https://github.com/ansh1501100-rgb/DynamicIslandWindows)** | Native Windows 10/11 desktop activity hub inspired by Dynamic Island with spring animations, media controls, timers, notifications, battery, telemetry, and plugins | [Win x64](https://github.com/ansh1501100-rgb/DynamicIslandWindows/releases/latest) | C#, .NET 8, WinUI 3, Win32, SQLite |
+| **[FaceGuard-AI-Rust](https://github.com/ansh1501100-rgb/FaceGuard-AI-Rust)** | Ultra-low-RAM native Rust v2.0 webcam presence guard with live hand-skeleton gesture controls, DPAPI-encrypted face storage, and privacy overlay | [Win x64](https://github.com/ansh1501100-rgb/FaceGuard-AI-Rust/releases/latest) | Rust, egui/eframe, ONNX Runtime, Win32 |
+| **[FaceGuard-AI](https://github.com/ansh1501100-rgb/FaceGuard-AI)** | Local-first Windows facial presence detection and multi-monitor screen privacy guard with 8-state hysteresis engine and tray integration | [Portable `.exe`](https://github.com/ansh1501100-rgb/FaceGuard-AI/releases/latest) | Electron, Python, ONNX, MediaPipe |
+| **[disk-sweep](https://github.com/ansh1501100-rgb/disk-sweep)** | Local Windows storage scanner and cleaner for cache, temp files, exact/perceptual duplicate photos, and duplicate documents with Recycle Bin safety | [Portable `.exe`](https://github.com/ansh1501100-rgb/disk-sweep/releases/latest) | Python, HTML/CSS/JS |
 
 ### Music & AI DJ Studio
 
